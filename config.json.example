@@ -1,0 +1,67 @@
+{
+  "_说明": "把本文件改名为 config.json 放在与 启动.command / 启动.bat 同一目录即可生效；不放进程序就不会被读取。load_all() 只认下面出现过的键名（CFG 里已有的），写错键名会被静默忽略。数值按默认规则 v1.6 给出，改动前请想清楚会不会让已下单的引物口径不一致。",
+
+  "len": [19, 23],
+  "_len": "引物长度范围（bp）。建议 19-23。太短特异性差，太长成本高且易发夹。",
+
+  "gc": [45.0, 60.0],
+  "_gc": "GC 含量区间（%）。建议 40-65；实验室常用 45-60。",
+
+  "tm": [58.0, 62.0],
+  "_tm": "Tm 允许区间（℃），按 primer3 / SantaLucia 1998 计算。建议 57-63，跨度不要大于 5 ℃，否则无法共用一个退火温度。",
+
+  "tm_target": 60.0,
+  "gc_target": 52.0,
+  "_target": "评分时向这两个值靠拢（不是硬约束）。",
+
+  "poly": 5,
+  "_poly": "连续同碱基达到这个数就淘汰（5 表示允许最多 4 个连排）。建议 4-6。",
+
+  "margin_max": 250,
+  "margin_tiers": [250, 600, 1000],
+  "_margin": "2R/3F 距基因边界的允许距离（bp）。先试 250，被相邻基因占满时依次放宽到 600、1000。放宽越大，敲掉的侧翼越多，务必人工确认。",
+
+  "p1": [800, 1200],
+  "p2": [800, 1200],
+  "_p12": "P1(1F-2R) 与 P2(3F-4R) 两个同源臂的产物长度（bp）。同源臂 < 500 bp 重组效率明显下降，> 1500 bp 需长片段酶。",
+
+  "p56": [400, 900],
+  "_p56": "5F-6R 内部检测片段长度（bp）。只要在普通 PCR 能扩出来的范围即可。",
+
+  "gap7": [200, 800],
+  "gap8": [200, 800],
+  "_gap78": "7F/8R 相对 1F/4R 再往外推的距离（bp），用于跨接头 PCR。",
+
+  "insert_len": 1400,
+  "_insert_len": "估算敲除后插入片段长度（潮霉素盒等），仅用于「KO 与 WT 条带差多少」的提示，不影响引物本身。换成别的筛选标记记得改这里。",
+
+  "p_utr": 8.0,
+  "p_utr_frac": 12.0,
+  "p_utr_depth": 0.05,
+  "p_utr_cap": 50.0,
+  "p_other": 60.0,
+  "p_inside": 1.5,
+  "inside_max": 500,
+  "neighbor_warn_gap": 500,
+  "_penalty": "罚分权重：相邻基因 UTR 软避让按重叠占比（p_utr_frac）和 UTR 深入深度（p_utr_depth）递增，封顶 p_utr_cap（低于非 UTR 主体 p_other，避免宁可落 CDS 也不落 UTR，也不鼓励靠缩短引物减罚分）；p_inside 为伸入目标基因每 bp 罚分；neighbor_warn_gap 为邻基因间隔低于该值时触发 RT-qPCR/回补警示。",
+
+  "w_hairpin": 6.0,
+  "w_homodimer": 2.0,
+  "w_tm": 3.0,
+  "w_gc": 0.3,
+  "p_end_gc": 4.0,
+  "_score": "候选打分权重，一般不用动。p_end_gc 是 3′ 端 GC 钳的偏好强度。",
+
+  "top_k": 40,
+  "top_k_pair": 90,
+  "pool_mult": 3,
+  "spec_tries": 10,
+  "_search": "搜索宽度（保留多少候选、特异性校验试几条）。基因密集区找不到引物时可适当调大，代价是变慢。",
+
+  "markers": {
+    "HTK":  ["TTGACCTCCACTAGCTCCAGCCAAGCC", "CGTCCGCAATGTGTTATTAAGTCGAC"],
+    "G418": ["CAGATACGGCAGAGAAATCGCAACCTC", "GTTTAGATTCCAAGTGTCTACTGCTGGC"]
+  },
+  "marker": "HTK",
+  "_markers": "筛选标记盒：每个盒一对同源臂 [2R 5′ 臂, 3F 5′ 臂]，合成 2R/3F 时直接接在前面。页面上的选项就是这几个键，加第三种盒（NAT / bar）只要在这里加一行。marker 只是命令行不带 --marker 时的默认值；页面上仍然必须手动选一次。臂序列必须与所用载体两端同源，写错就是整管引物报废。"
+}

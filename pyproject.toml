@@ -1,0 +1,66 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fg-knockout-primer-designer"
+version = "1.7.0"
+description = "Automated split-marker knockout (1F-8R) and complementation point-mutation primer design tool for Fusarium graminearum."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+keywords = [
+  "bioinformatics",
+  "fusarium-graminearum",
+  "primer-design",
+  "gene-knockout",
+  "split-marker",
+  "site-directed-mutagenesis",
+  "pcr",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+  "primer3-py>=2.0.0",
+  "openpyxl>=3.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.0.0",
+]
+
+[project.scripts]
+fg-primer-web = "webui:main"
+fg-primer-cli = "designer:main"
+
+[project.urls]
+Homepage = "https://github.com/HaidonKing/fg-knockout-primer-designer"
+Issues = "https://github.com/HaidonKing/fg-knockout-primer-designer/issues"
+
+[tool.setuptools]
+py-modules = [
+  "boot",
+  "designer",
+  "engine",
+  "mut_primer",
+  "schematic",
+  "thermo",
+  "webui",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-v"

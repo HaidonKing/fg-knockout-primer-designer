@@ -1,0 +1,67 @@
+name: Bug 报告 / Bug Report
+description: 反馈引物设计结果异常、程序崩溃或界面问题
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈问题！请尽可能完整填写以下信息，便于复现和定位。
+  - type: input
+    id: version
+    attributes:
+      label: 工具版本 / Tool version
+      placeholder: v1.7
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: 操作系统 / OS
+      options:
+        - macOS (Apple Silicon arm64)
+        - macOS (Intel x86_64)
+        - Windows 10/11
+        - Linux
+    validations:
+      required: true
+  - type: dropdown
+    id: backend
+    attributes:
+      label: 计算后端 / Thermodynamic backend
+      description: 可在网页底部或 Excel「元信息」表中查看
+      options:
+        - primer3 (首选)
+        - thermo.py (纯 Python 兜底)
+        - 不确定
+    validations:
+      required: true
+  - type: input
+    id: genes
+    attributes:
+      label: 涉及的基因号 / Gene ID(s)
+      placeholder: 例如：FG2G33560、FG3G07700
+    validations:
+      required: false
+  - type: input
+    id: marker_or_mut
+    attributes:
+      label: 标记盒或突变输入 / Marker or Mutation
+      placeholder: 例如：HTK / G418，或 125C>G
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述与复现步骤 / Steps to reproduce
+      description: 预期结果是什么？实际发生了什么？
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 错误信息或日志 / Logs
+      description: 若有 startup_log.txt 或终端报错，请粘贴在此
+      render: text
+    validations:
+      required: false

@@ -1,0 +1,6 @@
+# Core thermodynamic engine (optional but strongly recommended for consistent results)
+# Without primer3-py, the tool falls back to the built-in pure-Python SantaLucia model (thermo.py).
+primer3-py>=2.0.0
+
+# Excel (.xlsx) export support (falls back to CSV export if omitted)
+openpyxl>=3.1.0

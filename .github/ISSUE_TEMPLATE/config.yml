@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 参考基因组数据库 (wheatscab.com)
+    url: http://www.wheatscab.com
+    about: 核实禾谷镰孢基因模型、转录本及 lncRNA 注释信息

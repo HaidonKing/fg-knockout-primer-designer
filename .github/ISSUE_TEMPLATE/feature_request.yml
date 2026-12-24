@@ -1,0 +1,26 @@
+name: 功能建议 / Feature Request
+description: 提出新功能、新筛选标记盒或规则优化建议
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: 需求概述 / Summary
+      description: 你希望增加或改进什么功能？
+    validations:
+      required: true
+  - type: textarea
+    id: motivation
+    attributes:
+      label: 实验场景与动机 / Use case
+      description: 这能解决实验设计中的什么痛点？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议实现方式或参考口径（可选）/ Proposed approach
+      placeholder: 例如：新标记盒的 5′ 同源臂序列、参数阈值等
+    validations:
+      required: false

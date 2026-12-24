@@ -1,0 +1,593 @@
+{
+ "FG1G00280": {
+  "end": 81146,
+  "gene_len": 1765,
+  "keep_2R": 0,
+  "keep_3F": 0,
+  "margin_2R": 129,
+  "margin_3F": 235,
+  "p1_len": 1022,
+  "p2_len": 1076,
+  "p56_len": 820,
+  "p78_len": 5234,
+  "primers": {
+   "1F": {
+    "g_end": 82316,
+    "g_start": 82295,
+    "seq": "GTGTAAGGGTCACTGGGAGTTT",
+    "seq_full": "GTGTAAGGGTCACTGGGAGTTT",
+    "tm": 59.9
+   },
+   "2R": {
+    "g_end": 81295,
+    "g_start": 81276,
+    "seq": "ACATCGACTGTGGCATGACA",
+    "seq_full": "TTGACCTCCACTAGCTCCAGCCAAGCCACATCGACTGTGGCATGACA",
+    "tm": 59.7
+   },
+   "3F": {
+    "g_end": 79146,
+    "g_start": 79126,
+    "seq": "AGCGGAGTGGATAAACTTGCA",
+    "seq_full": "CGTCCGCAATGTGTTATTAAGTCGACAGCGGAGTGGATAAACTTGCA",
+    "tm": 60.0
+   },
+   "4R": {
+    "g_end": 78071,
+    "g_start": 78049,
+    "seq": "GGGGTGGAGAGGAAGGTATAGTA",
+    "seq_full": "GGGGTGGAGAGGAAGGTATAGTA",
+    "tm": 59.9
+   },
+   "5F": {
+    "g_end": 81013,
+    "g_start": 80993,
+    "seq": "GACCCAAACCCTTGCCTATCA",
+    "seq_full": "GACCCAAACCCTTGCCTATCA",
+    "tm": 60.0
+   },
+   "6R": {
+    "g_end": 80194,
+    "g_start": 80174,
+    "seq": "GCCTCGTATGTCTCGTCCAAT",
+    "seq_full": "GCCTCGTATGTCTCGTCCAAT",
+    "tm": 59.9
+   },
+   "7F": {
+    "g_end": 82529,
+    "g_start": 82508,
+    "seq": "TGAAAAGCCTCATAGCGTCTGT",
+    "seq_full": "TGAAAAGCCTCATAGCGTCTGT",
+    "tm": 60.0
+   },
+   "8R": {
+    "g_end": 77296,
+    "g_start": 77274,
+    "seq": "GCCGCCAGATATTCATTCTACCT",
+    "seq_full": "GCCGCCAGATATTCATTCTACCT",
+    "tm": 60.3
+   }
+  },
+  "seqid": "Chr1",
+  "start": 79382,
+  "strand": "-"
+ },
+ "FG1G15140": {
+  "end": 3270842,
+  "gene_len": 1266,
+  "keep_2R": 0,
+  "keep_3F": 0,
+  "margin_2R": 79,
+  "margin_3F": 66,
+  "p1_len": 961,
+  "p2_len": 1100,
+  "p56_len": 451,
+  "p78_len": 4153,
+  "primers": {
+   "1F": {
+    "g_end": 3268536,
+    "g_start": 3268516,
+    "seq": "GAGTGCCACCAAGACTGACAT",
+    "seq_full": "GAGTGCCACCAAGACTGACAT",
+    "tm": 60.3
+   },
+   "2R": {
+    "g_end": 3269497,
+    "g_start": 3269476,
+    "seq": "GGCAAGCAATATCTGCCGAATT",
+    "seq_full": "TTGACCTCCACTAGCTCCAGCCAAGCCGGCAAGCAATATCTGCCGAATT",
+    "tm": 60.0
+   },
+   "3F": {
+    "g_end": 3270931,
+    "g_start": 3270909,
+    "seq": "TCTCAGGTAGGCAGGTAGTATCA",
+    "seq_full": "CGTCCGCAATGTGTTATTAAGTCGACTCTCAGGTAGGCAGGTAGTATCA",
+    "tm": 59.5
+   },
+   "4R": {
+    "g_end": 3272028,
+    "g_start": 3272008,
+    "seq": "GTCACCGTTGTTGTTGCTGTT",
+    "seq_full": "GTCACCGTTGTTGTTGCTGTT",
+    "tm": 60.1
+   },
+   "5F": {
+    "g_end": 3269738,
+    "g_start": 3269718,
+    "seq": "CCAGTTCTCGCTTCCAGTCTT",
+    "seq_full": "CCAGTTCTCGCTTCCAGTCTT",
+    "tm": 60.0
+   },
+   "6R": {
+    "g_end": 3270189,
+    "g_start": 3270168,
+    "seq": "CATCCAGAGCCTTCTTCTTCGT",
+    "seq_full": "CATCCAGAGCCTTCTTCTTCGT",
+    "tm": 60.1
+   },
+   "7F": {
+    "g_end": 3268324,
+    "g_start": 3268303,
+    "seq": "ACCTAACGCAGAATATGACCGT",
+    "seq_full": "ACCTAACGCAGAATATGACCGT",
+    "tm": 59.6
+   },
+   "8R": {
+    "g_end": 3272475,
+    "g_start": 3272455,
+    "seq": "GACAGAGGTGTGCTTTCCAGT",
+    "seq_full": "GACAGAGGTGTGCTTTCCAGT",
+    "tm": 60.2
+   }
+  },
+  "seqid": "Chr1",
+  "start": 3269577,
+  "strand": "+"
+ },
+ "FG1G17270": {
+  "end": 3743923,
+  "gene_len": 651,
+  "keep_2R": 1,
+  "keep_3F": 0,
+  "margin_2R": -1,
+  "margin_3F": 188,
+  "p1_len": 822,
+  "p2_len": 1063,
+  "p56_len": 483,
+  "p78_len": 3328,
+  "primers": {
+   "1F": {
+    "g_end": 3742451,
+    "g_start": 3742431,
+    "seq": "AGCTGCGTGCTCTAAGAAACA",
+    "seq_full": "AGCTGCGTGCTCTAAGAAACA",
+    "tm": 60.3
+   },
+   "2R": {
+    "g_end": 3743273,
+    "g_start": 3743252,
+    "seq": "CACTTGATCCGTACGTGGAGAA",
+    "seq_full": "TTGACCTCCACTAGCTCCAGCCAAGCCCACTTGATCCGTACGTGGAGAA",
+    "tm": 60.1
+   },
+   "3F": {
+    "g_end": 3744133,
+    "g_start": 3744112,
+    "seq": "TGGGAATAGCATATCGCAAGGT",
+    "seq_full": "CGTCCGCAATGTGTTATTAAGTCGACTGGGAATAGCATATCGCAAGGT",
+    "tm": 59.6
+   },
+   "4R": {
+    "g_end": 3745195,
+    "g_start": 3745174,
+    "seq": "GCAAGACAGAGGAGGTGATTGA",
+    "seq_full": "GCAAGACAGAGGAGGTGATTGA",
+    "tm": 60.0
+   },
+   "5F": {
+    "g_end": 3743334,
+    "g_start": 3743314,
+    "seq": "GAGAGGGCTCGTTGCTATGTT",
+    "seq_full": "GAGAGGGCTCGTTGCTATGTT",
+    "tm": 60.1
+   },
+   "6R": {
+    "g_end": 3743816,
+    "g_start": 3743796,
+    "seq": "CATCTACAGAAGGGCGGTTCA",
+    "seq_full": "CATCTACAGAAGGGCGGTTCA",
+    "tm": 59.8
+   },
+   "7F": {
+    "g_end": 3742147,
+    "g_start": 3742127,
+    "seq": "TGAGAGACCGAGTCCATCTGT",
+    "seq_full": "TGAGAGACCGAGTCCATCTGT",
+    "tm": 60.0
+   },
+   "8R": {
+    "g_end": 3745476,
+    "g_start": 3745454,
+    "seq": "GAGGTATGAGGGCTACTACAGGA",
+    "seq_full": "GAGGTATGAGGGCTACTACAGGA",
+    "tm": 60.2
+   }
+  },
+  "seqid": "Chr1",
+  "start": 3743273,
+  "strand": "+"
+ },
+ "FG1G17720": {
+  "end": 3838262,
+  "gene_len": 1140,
+  "keep_2R": 0,
+  "keep_3F": 0,
+  "margin_2R": 144,
+  "margin_3F": 56,
+  "p1_len": 1188,
+  "p2_len": 874,
+  "p56_len": 702,
+  "p78_len": 4726,
+  "primers": {
+   "1F": {
+    "g_end": 3835790,
+    "g_start": 3835770,
+    "seq": "CTCCTTGAGAGACTTGCCGTT",
+    "seq_full": "CTCCTTGAGAGACTTGCCGTT",
+    "tm": 60.0
+   },
+   "2R": {
+    "g_end": 3836978,
+    "g_start": 3836957,
+    "seq": "GCAACTCAGTAGTGCCTAGACT",
+    "seq_full": "TTGACCTCCACTAGCTCCAGCCAAGCCGCAACTCAGTAGTGCCTAGACT",
+    "tm": 59.5
+   },
+   "3F": {
+    "g_end": 3838339,
+    "g_start": 3838319,
+    "seq": "CCTGATTGGCTCTGATGACCT",
+    "seq_full": "CGTCCGCAATGTGTTATTAAGTCGACCCTGATTGGCTCTGATGACCT",
+    "tm": 59.5
+   },
+   "4R": {
+    "g_end": 3839214,
+    "g_start": 3839192,
+    "seq": "CCAGGTGACTTCTTGAGGATTGA",
+    "seq_full": "CCAGGTGACTTCTTGAGGATTGA",
+    "tm": 60.0
+   },
+   "5F": {
+    "g_end": 3837236,
+    "g_start": 3837216,
+    "seq": "ATACCAGCCTACCCTTTCCCA",
+    "seq_full": "ATACCAGCCTACCCTTTCCCA",
+    "tm": 60.3
+   },
+   "6R": {
+    "g_end": 3837937,
+    "g_start": 3837917,
+    "seq": "CCATCCAGTTCTTGGTCAGGT",
+    "seq_full": "CCATCCAGTTCTTGGTCAGGT",
+    "tm": 59.6
+   },
+   "7F": {
+    "g_end": 3835203,
+    "g_start": 3835183,
+    "seq": "CACCCATAACATCCACCACCA",
+    "seq_full": "CACCCATAACATCCACCACCA",
+    "tm": 60.0
+   },
+   "8R": {
+    "g_end": 3839928,
+    "g_start": 3839908,
+    "seq": "GCCATTTCACCTTTCAAGCGT",
+    "seq_full": "GCCATTTCACCTTTCAAGCGT",
+    "tm": 60.0
+   }
+  },
+  "seqid": "Chr1",
+  "start": 3837123,
+  "strand": "+"
+ },
+ "FG1G24370": {
+  "end": 5297297,
+  "gene_len": 844,
+  "keep_2R": 0,
+  "keep_3F": 46,
+  "margin_2R": 218,
+  "margin_3F": -46,
+  "p1_len": 1122,
+  "p2_len": 1141,
+  "p56_len": 436,
+  "p78_len": 4064,
+  "primers": {
+   "1F": {
+    "g_end": 5295113,
+    "g_start": 5295094,
+    "seq": "GCCTTCAATGACCCACTCGT",
+    "seq_full": "GCCTTCAATGACCCACTCGT",
+    "tm": 60.3
+   },
+   "2R": {
+    "g_end": 5296235,
+    "g_start": 5296215,
+    "seq": "GACCACCATGTGACTGTTGGT",
+    "seq_full": "TTGACCTCCACTAGCTCCAGCCAAGCCGACCACCATGTGACTGTTGGT",
+    "tm": 60.5
+   },
+   "3F": {
+    "g_end": 5297273,
+    "g_start": 5297252,
+    "seq": "GGTACATGACATCGTTTCTCCA",
+    "seq_full": "CGTCCGCAATGTGTTATTAAGTCGACGGTACATGACATCGTTTCTCCA",
+    "tm": 58.1
+   },
+   "4R": {
+    "g_end": 5298412,
+    "g_start": 5298392,
+    "seq": "TGACCCCGACTGAGTTGTAGT",
+    "seq_full": "TGACCCCGACTGAGTTGTAGT",
+    "tm": 60.5
+   },
+   "5F": {
+    "g_end": 5296562,
+    "g_start": 5296540,
+    "seq": "CATCCTCTATGCGATTGGGGTAA",
+    "seq_full": "CATCCTCTATGCGATTGGGGTAA",
+    "tm": 60.0
+   },
+   "6R": {
+    "g_end": 5296994,
+    "g_start": 5296975,
+    "seq": "GACACCACTTCTGCCACAGA",
+    "seq_full": "GACACCACTTCTGCCACAGA",
+    "tm": 59.9
+   },
+   "7F": {
+    "g_end": 5294557,
+    "g_start": 5294537,
+    "seq": "GCCAAGGAGCTTATCCCCTTT",
+    "seq_full": "GCCAAGGAGCTTATCCCCTTT",
+    "tm": 60.1
+   },
+   "8R": {
+    "g_end": 5298622,
+    "g_start": 5298600,
+    "seq": "GCAGTATGGGAAATAGGTATGCG",
+    "seq_full": "GCAGTATGGGAAATAGGTATGCG",
+    "tm": 59.3
+   }
+  },
+  "seqid": "Chr1",
+  "start": 5296454,
+  "strand": "+"
+ },
+ "FG2G12520": {
+  "end": 2599499,
+  "gene_len": 3368,
+  "keep_2R": 0,
+  "keep_3F": 0,
+  "margin_2R": 80,
+  "margin_3F": 92,
+  "p1_len": 877,
+  "p2_len": 956,
+  "p56_len": 444,
+  "p78_len": 6378,
+  "primers": {
+   "1F": {
+    "g_end": 2595175,
+    "g_start": 2595154,
+    "seq": "CAGCCACTGACTATCCTGTTCA",
+    "seq_full": "CAGCCACTGACTATCCTGTTCA",
+    "tm": 59.8
+   },
+   "2R": {
+    "g_end": 2596051,
+    "g_start": 2596030,
+    "seq": "GGCTCACCACCACATATCTTGA",
+    "seq_full": "TTGACCTCCACTAGCTCCAGCCAAGCCGGCTCACCACCACATATCTTGA",
+    "tm": 60.1
+   },
+   "3F": {
+    "g_end": 2599614,
+    "g_start": 2599592,
+    "seq": "CCGTTCTTCAACTATGGGAGTGT",
+    "seq_full": "CGTCCGCAATGTGTTATTAAGTCGACCCGTTCTTCAACTATGGGAGTGT",
+    "tm": 60.3
+   },
+   "4R": {
+    "g_end": 2600567,
+    "g_start": 2600547,
+    "seq": "TCTTGCTCTTCTCAACCGCAT",
+    "seq_full": "TCTTGCTCTTCTCAACCGCAT",
+    "tm": 60.0
+   },
+   "5F": {
+    "g_end": 2596209,
+    "g_start": 2596189,
+    "seq": "GATCTCCTGTTCGCCACTTGA",
+    "seq_full": "GATCTCCTGTTCGCCACTTGA",
+    "tm": 60.1
+   },
+   "6R": {
+    "g_end": 2596652,
+    "g_start": 2596632,
+    "seq": "CGTACCGCCAAAGAACCTAGT",
+    "seq_full": "CGTACCGCCAAAGAACCTAGT",
+    "tm": 60.1
+   },
+   "7F": {
+    "g_end": 2594505,
+    "g_start": 2594485,
+    "seq": "GCCTTACCTTGCCTTAGTCGT",
+    "seq_full": "GCCTTACCTTGCCTTAGTCGT",
+    "tm": 60.1
+   },
+   "8R": {
+    "g_end": 2600883,
+    "g_start": 2600862,
+    "seq": "CGTTACTTACCAGCCACAGACA",
+    "seq_full": "CGTTACTTACCAGCCACAGACA",
+    "tm": 60.3
+   }
+  },
+  "seqid": "Chr2",
+  "start": 2596132,
+  "strand": "+"
+ },
+ "FG2G17820": {
+  "end": 3739585,
+  "gene_len": 669,
+  "keep_2R": 0,
+  "keep_3F": 0,
+  "margin_2R": 95,
+  "margin_3F": 50,
+  "p1_len": 942,
+  "p2_len": 898,
+  "p56_len": 533,
+  "p78_len": 3274,
+  "primers": {
+   "1F": {
+    "g_end": 3740643,
+    "g_start": 3740622,
+    "seq": "CCTGTGTTCTTTCTGGATGGGA",
+    "seq_full": "CCTGTGTTCTTTCTGGATGGGA",
+    "tm": 60.0
+   },
+   "2R": {
+    "g_end": 3739702,
+    "g_start": 3739681,
+    "seq": "GGAAGGCTACTTGCTGTACCTT",
+    "seq_full": "TTGACCTCCACTAGCTCCAGCCAAGCCGGAAGGCTACTTGCTGTACCTT",
+    "tm": 60.0
+   },
+   "3F": {
+    "g_end": 3738866,
+    "g_start": 3738848,
+    "seq": "TCCGCAGTTTTCCCTTGCT",
+    "seq_full": "CGTCCGCAATGTGTTATTAAGTCGACTCCGCAGTTTTCCCTTGCT",
+    "tm": 59.8
+   },
+   "4R": {
+    "g_end": 3737969,
+    "g_start": 3737949,
+    "seq": "TCTTCCAGTCCCATCTCAGCT",
+    "seq_full": "TCTTCCAGTCCCATCTCAGCT",
+    "tm": 60.3
+   },
+   "5F": {
+    "g_end": 3739539,
+    "g_start": 3739520,
+    "seq": "TTGTAAGACACCGCAAGCCA",
+    "seq_full": "TTGTAAGACACCGCAAGCCA",
+    "tm": 60.2
+   },
+   "6R": {
+    "g_end": 3739007,
+    "g_start": 3738987,
+    "seq": "ACTGCCCCTCCTGTAGAATCT",
+    "seq_full": "ACTGCCCCTCCTGTAGAATCT",
+    "tm": 60.0
+   },
+   "7F": {
+    "g_end": 3740995,
+    "g_start": 3740977,
+    "seq": "TGCAAGGCAGGTGGTGATT",
+    "seq_full": "TGCAAGGCAGGTGGTGATT",
+    "tm": 59.8
+   },
+   "8R": {
+    "g_end": 3737722,
+    "g_start": 3737700,
+    "seq": "GCTCTATAAGGCGGTATAAGGCT",
+    "seq_full": "GCTCTATAAGGCGGTATAAGGCT",
+    "tm": 59.6
+   }
+  },
+  "seqid": "Chr2",
+  "start": 3738917,
+  "strand": "-"
+ },
+ "FG2G33560": {
+  "end": 6844966,
+  "gene_len": 857,
+  "keep_2R": 0,
+  "keep_3F": 0,
+  "margin_2R": 110,
+  "margin_3F": 9,
+  "p1_len": 871,
+  "p2_len": 802,
+  "p56_len": 637,
+  "p78_len": 3485,
+  "primers": {
+   "1F": {
+    "g_end": 6843129,
+    "g_start": 6843109,
+    "seq": "CCGTCAAATGCTGGACCCTTA",
+    "seq_full": "CCGTCAAATGCTGGACCCTTA",
+    "tm": 60.3
+   },
+   "2R": {
+    "g_end": 6843999,
+    "g_start": 6843979,
+    "seq": "GGCAGTTACCTCACAACGGTA",
+    "seq_full": "TTGACCTCCACTAGCTCCAGCCAAGCCGGCAGTTACCTCACAACGGTA",
+    "tm": 60.0
+   },
+   "3F": {
+    "g_end": 6844997,
+    "g_start": 6844976,
+    "seq": "CTCTCAAGTGATGTGACTGGCT",
+    "seq_full": "CGTCCGCAATGTGTTATTAAGTCGACCTCTCAAGTGATGTGACTGGCT",
+    "tm": 60.0
+   },
+   "4R": {
+    "g_end": 6845799,
+    "g_start": 6845777,
+    "seq": "GCTAGGAAATAGGTGATCCGAGT",
+    "seq_full": "GCTAGGAAATAGGTGATCCGAGT",
+    "tm": 59.4
+   },
+   "5F": {
+    "g_end": 6844206,
+    "g_start": 6844188,
+    "seq": "CACCAACAACAACCGCCAT",
+    "seq_full": "CACCAACAACAACCGCCAT",
+    "tm": 59.3
+   },
+   "6R": {
+    "g_end": 6844846,
+    "g_start": 6844824,
+    "seq": "TCTCAGCCAAGAAGGTAGGTAGA",
+    "seq_full": "TCTCAGCCAAGAAGGTAGGTAGA",
+    "tm": 60.0
+   },
+   "7F": {
+    "g_end": 6842873,
+    "g_start": 6842854,
+    "seq": "CCACCGTCAACGTCCTTGTA",
+    "seq_full": "CCACCGTCAACGTCCTTGTA",
+    "tm": 60.0
+   },
+   "8R": {
+    "g_end": 6846358,
+    "g_start": 6846338,
+    "seq": "CATAACATCGTCCCACCAGCA",
+    "seq_full": "CATAACATCGTCCCACCAGCA",
+    "tm": 60.4
+   }
+  },
+  "seqid": "Chr2",
+  "start": 6844110,
+  "strand": "+"
+ },
+ "_meta": {
+  "backend": "primer3",
+  "backend_ver": "2.4.0",
+  "generated_by": "tests/make_baseline.py",
+  "note": "由 tests/make_baseline.py 生成；比对时序列/坐标/产物长度按精确值，Tm 允许 ±1.5 ℃",
+  "version": "1.6"
+ }
+}

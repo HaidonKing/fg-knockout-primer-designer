@@ -1,0 +1,66 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
+*.whl
+*.zip
+wheels/
+pylibs/
+.pylibs/
+runtime/
+runtime-*/
+libs/
+
+# Local runtime config (only config.json.example is tracked)
+config.json
+
+# Runtime logs & generated files
+startup_log.txt
+启动日志.txt
+run_log.txt
+diag_report.txt
+网址.txt
+*.log
+*_引物_*.csv
+*_引物.csv
+primers.csv
+primers.xlsx
+mut_primers.csv
+mut_primers.xlsx
+
+# macOS metadata (especially important on exFAT / external drives)
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+
+# Windows metadata
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
